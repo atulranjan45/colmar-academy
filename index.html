@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colmar Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center py-3">
+      <div class="d-flex align-items-center">
+       <!-- <img src="assets/images/ic-logo.svg" alt="Logo" class="logo me-2">-->
+        <img src="https://images.unsplash.com/photo-1596496059782-4f1f2b84fa36?auto=format&fit=crop&w=800&q=80" alt="Students reading" class="hero-img rounded shadow">
+
+        <span class="logo-text">COLMAR <span class="text-primary">ACADEMY</span></span>
+      </div>
+      <nav class="d-none d-md-block">
+        <ul class="nav">
+          <li class="nav-item"><a href="#" class="nav-link">On Campus</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Online</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">For Companies</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Sign In</a></li>
+        </ul>
+      </nav>
+      <div class="d-md-none mobile-icons">
+        <a href="#"><img src="assets/images/ic-on-campus.svg" alt="Campus" class="me-3"></a>
+        <a href="#"><img src="assets/images/ic-online.svg" alt="Online" class="me-3"></a>
+        <a href="#"><img src="assets/images/ic-login.svg" alt="Login"></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO 
+  <section class="hero d-flex align-items-center">
+    <div class="container d-flex flex-column flex-lg-row align-items-center">
+      <div class="hero-img-wrapper mb-4 mb-lg-0 col-lg-6">
+        <img src="assets/images/banner.jpg" alt="Students reading" class="hero-img rounded shadow">
+      </div>
+      <div class="hero-content col-lg-6 text-center text-lg-start">
+        <h1 class="hero-title">Learn something new everyday</h1>
+        <p class="hero-text">Expand your skills with courses designed for the future of work.</p>
+        <a href="#" class="btn btn-hero">Start here</a>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- HERO -->
+<section id="hero-section" class="hero-gradient py-5 px-4">
+  <div id="hero-container" class="container d-flex flex-column flex-lg-row align-items-center">
+    <div id="hero-img-wrapper" class="col-lg-6 pe-lg-5 mb-4 mb-lg-0">
+      <img id="hero-img" src="assets/images/banner.jpg" class="img-fluid rounded shadow" alt="Students reading">
+    </div>
+    <div id="hero-content" class="col-lg-6 text-center text-lg-start px-lg-5">
+      <h1 id="hero-title" class="fw-bold display-5 mb-3">Learn something new everyday</h1>
+      <p id="hero-text" class="text-muted fs-5 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <a id="hero-btn" href="#" class="btn btn-dark btn-lg px-5 py-3 shadow">Start here</a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- INFORMATION -->
+  <section class="info-section py-5">
+    <div class="container d-flex flex-column flex-lg-row">
+      <div class="info-left col-lg-6 mb-5 mb-lg-0">
+        <img src="assets/images/information-main.jpg" alt="Keep practicing" class="info-main-img rounded shadow mb-3">
+        <h2 class="info-title">It doesn’t hurt to keep practicing</h2>
+        <p class="info-quote">“Curabitur vitae libero in ipsum porttitor consequat. Aliquam et commodo lectus, nec consequat neque. Sed non accumsan urna. Phasellus sed consequat ex.”</p>
+        <p class="info-author">— Emanuel, Sr Strategist at Hiring.com</p>
+      </div>
+      <div class="info-right col-lg-6">
+        <div class="info-card mb-4">
+          <img src="assets/images/information-orientation.jpg" alt="Orientation" class="info-img rounded shadow-sm mb-2">
+          <h5>Orientation date</h5>
+          <p class="small text-muted">Tue 10/11 & Wed 10/12: 8am–3pm</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+        <div class="info-card mb-4">
+          <img src="assets/images/information-campus.jpg" alt="Campus" class="info-img rounded shadow-sm mb-2">
+          <h5>Our Campus</h5>
+          <p class="small text-muted">Find which campus is close by you</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+        <div class="info-card">
+          <img src="assets/images/information-guest-lecture.jpg" alt="Guest Lecture" class="info-img rounded shadow-sm mb-2">
+          <h5>Special guest lecture</h5>
+          <p class="small text-muted">Join a keynote with Oliver Sack about music in medical treatment</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses-section py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Start Learning</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="course-card">
+            <img src="assets/images/course-software.jpg" alt="Software" class="rounded mb-3">
+            <h5>Software Engineering</h5>
+            <p class="small text-muted">Web Development, Mobile Development, IoT, APIs</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="course-card">
+            <img src="assets/images/course-computer-art.jpg" alt="Computer Art" class="rounded mb-3">
+            <h5>Computer Art</h5>
+            <p class="small text-muted">Imaging & Design, Web Design, Motion Graphics</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="course-card">
+            <img src="assets/images/course-design.jpg" alt="Design" class="rounded mb-3">
+            <h5>Design</h5>
+            <p class="small text-muted">UX Design, User Research, Visual Design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer bg-light py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0 small">&copy; 2025 Colmar Academy. All rights reserved.</p>
+      <div>
+        <a href="#" class="small text-dark me-3">Terms</a>
+        <a href="#" class="small text-dark">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
