@@ -22,6 +22,3 @@ This is a **responsive landing page** for a fictional school called **Colmar Aca
 - **Bootstrap 5** – Grid system, buttons, and responsive components.  
 - **Images & Videos** – Banner, course images, and thesis video.  
 
----
-
-
