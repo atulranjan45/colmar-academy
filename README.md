@@ -24,5 +24,4 @@ This is a **responsive landing page** for a fictional school called **Colmar Aca
 
 ---
 
-## 📂 Project Structure
 
